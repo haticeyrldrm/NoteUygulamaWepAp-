@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hatice\\MinimalNoteApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\services\\concretes\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\services\\concretes\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\services\\concretes\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\services\\concretes\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\repositories\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\repositories\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\mappings\\noteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\mappings\\noteprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\dtos\\resultnotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\dtos\\resultnotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\datas\\notedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\datas\\notedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\dtos\\createnotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\dtos\\createnotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|c:\\users\\hatice\\minimalnoteapp\\minimalnoteapp\\migrations\\20261011162606_migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21721FD5-1E98-4C57-A45C-827417160BD3}|MinimalNoteApp\\MinimalNoteApp.csproj|solutionrelative:minimalnoteapp\\migrations\\20261011162606_migration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Program.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Program.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Program.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAApwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T15:45:26.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\appsettings.json",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\appsettings.json",
+              "RelativeToolTip": "MinimalNoteApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-06T15:19:14.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MinimalNoteApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-12T16:09:38.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T15:53:12.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\Concretes\\AuthService.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Services\\Concretes\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\Concretes\\AuthService.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Services\\Concretes\\AuthService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:33:17.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\IAuthService.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:25:28.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Dtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:19:50.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T16:32:20.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "INoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Repositories\\Interfaces\\INoteRepository.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Repositories\\Interfaces\\INoteRepository.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Repositories\\Interfaces\\INoteRepository.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Repositories\\Interfaces\\INoteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T17:06:29.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\NotesController.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Controllers\\NotesController.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Controllers\\NotesController.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Controllers\\NotesController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T15:37:57.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\Concretes\\UserService.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Services\\Concretes\\UserService.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Services\\Concretes\\UserService.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Services\\Concretes\\UserService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwD0AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T16:02:41.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NoteProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Mappings\\NoteProfile.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Mappings\\NoteProfile.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Mappings\\NoteProfile.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Mappings\\NoteProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T16:15:15.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResultNoteDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\ResultNoteDto.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Dtos\\ResultNoteDto.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\ResultNoteDto.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Dtos\\ResultNoteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T15:51:40.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NoteDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Datas\\NoteDbContext.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Datas\\NoteDbContext.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Datas\\NoteDbContext.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Datas\\NoteDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T16:19:44.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Models\\Note.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Models\\Note.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:12:48.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateNotDto.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\CreateNotDto.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Dtos\\CreateNotDto.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Dtos\\CreateNotDto.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Dtos\\CreateNotDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T15:46:41.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20261011162606_migration1.cs",
+              "DocumentMoniker": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Migrations\\20261011162606_migration1.cs",
+              "RelativeDocumentMoniker": "MinimalNoteApp\\Migrations\\20261011162606_migration1.cs",
+              "ToolTip": "C:\\Users\\Hatice\\MinimalNoteApp\\MinimalNoteApp\\Migrations\\20261011162606_migration1.cs",
+              "RelativeToolTip": "MinimalNoteApp\\Migrations\\20261011162606_migration1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-11T16:26:11.171Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
